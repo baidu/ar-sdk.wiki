@@ -11,5 +11,8 @@
     <uses-feature android:name="android.hardware.camera"/>
     <uses-feature android:name="android.hardware.camera.autofocus"/>
 
+初始化 ARController
+``` Java
+ARController.setup(mDuMixSource, mDuMixTarget, MixCallback);
 
 
