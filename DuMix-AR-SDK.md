@@ -15,8 +15,7 @@ DuMix AR平台是百度AR推出的AR技术产品化应用服务，帮助开发�
 
 AR案例展示
 -----
-[Contribution guidelines for this project](docs/CONTRIBUTING.md)
-This site was built using [GitHub Pages](https://pages.github.com/).
+ > 百度AR案例集锦 [视频展示](http://ar-fm.cdn.bcebos.com/ar-website%2FARcasejinji12-21.mp4).
 
 平台支持
 -----
