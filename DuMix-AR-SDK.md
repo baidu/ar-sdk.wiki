@@ -26,6 +26,6 @@ AR案例展示
 
 技术支持
 -----
- >Email:
- >QQ:
+ >Email : xiegaoxi@baidu.com <br>
+ >百度AR开发交流群 号码：47208111
 
