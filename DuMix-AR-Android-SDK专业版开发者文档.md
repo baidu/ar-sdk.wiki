@@ -34,3 +34,21 @@
 <uses-feature android:name="android.hardware.camera"/>
 <uses-feature android:name="android.hardware.camera.autofocus"/>
 ```
+
+### 第4步：在代码中配置aip权限
+
+```
+// 设置App Id
+DuMixARConfig.setAppId("xxxx");
+// 设置API Key
+DuMixARConfig.setAPIKey("xxxxxxxx");
+// 设置Secret Key
+DuMixARConfig.setSecretKey("xxxxx");
+```
+### 第5步：在代码中启动AR
+
+```
+arControler.setup(DuMixSource source, DuMixTarget target, DuMixCallback callback)
+```
+其他API及参数说明参考 [API文档](https://github.com/baidu/ar-sdk/wiki/android-sdk-%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E)
+
