@@ -51,7 +51,7 @@ DuMixARConfig.setSecretKey("xxxxx");
 // init arControler
 arControler = new ARContraler(context,false);
 // setup ar
-arControler.setup(DuMixSource <https://dumix.baidu.com> source, DuMixTarget target, DuMixCallback callback)
+arControler.setup(DuMixSource source, DuMixTarget target, DuMixCallback callback)
 ```
 [DuMixSource](https://github.com/baidu/ar-sdk/wiki/android-sdk-%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E#setup%E5%8F%82%E6%95%B0dumixsource%E7%B1%BB%E8%AF%B4%E6%98%8E%E5%A6%82%E4%B8%8B) :  AR输入参数类
 [DuMixTarget](https://github.com/baidu/ar-sdk/wiki/android-sdk-%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E#setup%E5%8F%82%E6%95%B0dumixtarget%E7%B1%BB%E8%AF%B4%E6%98%8E%E5%A6%82%E4%B8%8B) :  返回参数类
