@@ -53,9 +53,9 @@ arControler = new ARContraler(context,false);
 // setup ar
 arControler.setup(DuMixSource <https://dumix.baidu.com> source, DuMixTarget target, DuMixCallback callback)
 ```
-[DuMixSource](https://github.com/baidu/ar-sdk/wiki/android-sdk-%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E/_edit#setup%E5%8F%82%E6%95%B0dumixsource%E7%B1%BB%E8%AF%B4%E6%98%8E%E5%A6%82%E4%B8%8B) :  AR输入参数类
-[DuMixTarget](https://github.com/baidu/ar-sdk/wiki/android-sdk-%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E/_edit#setup%E5%8F%82%E6%95%B0dumixtarget%E7%B1%BB%E8%AF%B4%E6%98%8E%E5%A6%82%E4%B8%8B) :  返回参数类
-[DuMixCallback](https://github.com/baidu/ar-sdk/wiki/android-sdk-%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E/_edit#setup%E5%8F%82%E6%95%B0dumixtarget%E7%B1%BB%E8%AF%B4%E6%98%8E%E5%A6%82%E4%B8%8B) :  AR操作过程中状态回调
+[DuMixSource](https://github.com/baidu/ar-sdk/wiki/android-sdk-%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E#setup%E5%8F%82%E6%95%B0dumixsource%E7%B1%BB%E8%AF%B4%E6%98%8E%E5%A6%82%E4%B8%8B) :  AR输入参数类
+[DuMixTarget](https://github.com/baidu/ar-sdk/wiki/android-sdk-%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E#setup%E5%8F%82%E6%95%B0dumixtarget%E7%B1%BB%E8%AF%B4%E6%98%8E%E5%A6%82%E4%B8%8B) :  返回参数类
+[DuMixCallback](https://github.com/baidu/ar-sdk/wiki/android-sdk-%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E#%E6%93%8D%E4%BD%9C%E7%BB%93%E6%9E%9C%E5%8F%8A%E5%86%85%E9%83%A8%E7%8A%B6%E6%80%81%E5%9B%9E%E8%B0%83%E6%8E%A5%E5%8F%A3%E5%A6%82%E4%B8%8B) :  AR操作过程中状态回调
 
 #### AR类型说明
 
