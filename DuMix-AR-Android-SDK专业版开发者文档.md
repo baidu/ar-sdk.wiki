@@ -57,7 +57,7 @@ arControler.setup(DuMixSource <https://dumix.baidu.com> source, DuMixTarget targ
 [DuMixTarget](https://github.com/baidu/ar-sdk/wiki/android-sdk-%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E/_edit#setup%E5%8F%82%E6%95%B0dumixtarget%E7%B1%BB%E8%AF%B4%E6%98%8E%E5%A6%82%E4%B8%8B) :  返回参数类
 [DuMixCallback](https://github.com/baidu/ar-sdk/wiki/android-sdk-%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E/_edit#setup%E5%8F%82%E6%95%B0dumixtarget%E7%B1%BB%E8%AF%B4%E6%98%8E%E5%A6%82%E4%B8%8B) :  AR操作过程中状态回调
 
-####AR类型说明
+#### AR类型说明
 
 | 类型      |    Type | 说明  |
 | :-------- | --------:| :--: |
