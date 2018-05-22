@@ -1,4 +1,4 @@
-ARControler调用接口类如下：
+####ARControler调用接口类如下：
   
     /**
      * 开启百度AR功能
@@ -143,7 +143,7 @@ ARControler调用接口类如下：
      */
     void cancelDownloadCase(String arKey);
 
-setup参数DuMixSource类说明如下：
+####setup参数DuMixSource类说明如下：
 
     // ar场景的唯一标示ID
     private String mArKey;
@@ -161,7 +161,7 @@ setup参数DuMixSource类说明如下：
     private int mSourceWidth = 0;
     private int mSourceHeight = 0;
 
- setup参数DuMixTarget类说明如下： 
+####setup参数DuMixTarget类说明如下： 
 
     // ar绘制目标，用于将最终绘制完的图像返回
     private SurfaceTexture mDrawTarget;
@@ -174,7 +174,7 @@ setup参数DuMixSource类说明如下：
     // 是否绘制相机背景
     private boolean mDrawPreview;
 
-操作结果及内部状态回调接口如下：
+####操作结果及内部状态回调接口如下：
 DuMixCallback：
 
     /**
@@ -249,7 +249,7 @@ DuMixCallback：
      */
     void onRelease(boolean result);
 
-TakePictureCallback：
+####TakePictureCallback：
      
     /**
      * 拍照结果返回
@@ -259,7 +259,7 @@ TakePictureCallback：
      */
     void onPictureTake(boolean result, String filePath);
 
-MovieRecorderCallback：
+####MovieRecorderCallback：
 
     void onRecorderStart(boolean result);
 
