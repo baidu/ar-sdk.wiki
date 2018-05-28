@@ -45,6 +45,8 @@ DuMixARConfig.setSecretKey("xxxxx");
 ### 第4步：在代码中启动AR
 
 ```java
+// 初始化arValue参数
+ARConfig.initARConfig(arValue);
 // init arControler
 arControler = new ARControler(context,false);
 // setup ar
