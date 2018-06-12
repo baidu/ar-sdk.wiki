@@ -119,16 +119,6 @@
     //    boolean isContainMisic(String resFilePath);
 
     /**
-     * 静音（多媒体音频）
-     */
-    void closeVolume();
-
-    /**
-     * 开启声音（多媒体音频）
-     */
-    void openVolume();
-
-    /**
      * 结束ar,释放相关资源
      */
     void release();
