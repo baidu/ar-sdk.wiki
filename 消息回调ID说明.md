@@ -1,5 +1,9 @@
 ```java
-
+    
+    /**
+     * 授权失败
+     */
+    public static final int MSG_AUTH_FAIL = 1111;
     /**
      * 在开始请求时发现没有网络
      */
