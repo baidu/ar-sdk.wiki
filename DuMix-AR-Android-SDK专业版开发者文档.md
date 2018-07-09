@@ -200,7 +200,7 @@ void onReset(boolean result);
 void onRelease(boolean result);
 ```
 
-onStateChange 状态说明
+###onStateChange 状态说明
 | 类型      | 字段（MsgField）|   ID | 说明  |
 | :-------- | :-------- | :--------:| :--: |
 | 通用型  |MSG_ON_QUERY_RESOURCE| 2300 | 开始查询资源|
@@ -233,7 +233,7 @@ onStateChange 状态说明
 |设备不支持AR   |IMSG_DEVICE_NOT_SUPPORT| 30001 | 设备不支持AR|
 |网络   |IMSG_NO_NETWORK| 2511 | 网络未连接|
 
-#接口说明
+##接口说明
 
 ##下载Case 接口
 
