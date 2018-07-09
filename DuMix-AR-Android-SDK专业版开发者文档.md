@@ -234,9 +234,9 @@ onStateChange 状态说明
 |设备不支持AR   |IMSG_DEVICE_NOT_SUPPORT| 30001 | 设备不支持AR|
 |网络   |IMSG_NO_NETWORK| 2511 | 网络未连接|
 
-##接口说明
+## 接口说明
 
-##下载Case 接口
+## 下载Case 接口
 
     arKey：需要下载的内容id
     mARController.downloadCase(arKey, new ArCaseDownloadListener() {
@@ -249,7 +249,7 @@ onStateChange 状态说明
                  //下载成回调
                 }
             });
-##拍摄
+## 拍摄
 	path: 拍照后图片文件保存路径
     mARController.takePicture(path, new TakePictureCallback() {
                 @Override
@@ -257,7 +257,7 @@ onStateChange 状态说明
                 //result 拍照状态, filePath 返回路径
                 }
             });
-##录制
+## 录制
 	path: 拍照后图片文件保存路径
     mARController.startRecord(path, mRecordMaxTime, new MovieRecorderCallback() {
                 @Override
@@ -280,7 +280,7 @@ onStateChange 状态说明
                 // error
                 }
             });
-##停止录制
+## 停止录制
 
     mARController.stopRecord();
 
