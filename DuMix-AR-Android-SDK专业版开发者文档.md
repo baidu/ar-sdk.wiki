@@ -110,7 +110,7 @@ private int mSourceHeight = 0;
 | 本地识图    | 6 |  在手机端进行图像识别检索，用于实现基于2D图片的AR内容识别触发。 |
 | 云端识图    | 7 | 云端图像识别检索，用于实现基于2D图片的AR内容识别触发。  |
 | IMU类型     | 8|基于手机IMU，实时获取手机在空间中的相对位置和姿态，将AR内容定位呈现在手机当前所处的三维空间中|
-DuMixTarget:  AR返回参数类
+#### DuMixTarget:  AR返回参数类
 ```
 // ar绘制目标，用于将最终绘制完的图像返回
 private SurfaceTexture mDrawTarget;
@@ -124,7 +124,7 @@ private ScaleType mScaleType;
 private boolean mDrawPreview;
 ```
 
-DuMixCallback接口回调说明
+#### DuMixCallback接口回调说明
 
 ```
 /**
@@ -200,7 +200,7 @@ void onReset(boolean result);
 void onRelease(boolean result);
 ```
 
-onStateChange 状态说明
+#### onStateChange 状态说明
 
 | 类型      | 字段（MsgField）|   ID | 说明  |
 | :-------- | :-------- | :--------:| :--: |
