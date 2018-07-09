@@ -284,13 +284,13 @@ onStateChange 状态说明
 
     mARController.stopRecord();
 
-#Demo 说明
+# Demo 说明
 
  1. Camera Module 对系统Camera进行的封装.包括打开，关闭和PreviewFrame的获取等接口。
  2. Speech Module  语音识别能力的封装
  3. TTS Modle         TTS能力封装
 
-#注意事项
+# 注意事项
  4. DuMix AR引擎正常运行依赖必要的硬件基础，因此对硬件有一定的要求，对不满足的手机采用“黑名单”策略，也就是命中“黑名单”的手机会被屏蔽，不能正常使用DuMix AR。屏蔽依据的参数主要有内存大小，CPU核数，安卓版本等等手机基本信息；还有针对特殊机型的屏蔽，依据手机型号。
  5. DuMix AR SDK的 minSdkVersion为 19；targetSdkVersion 建议设为 24。
  6. AR内容平台的项目只有“审核通过”并执行“上线”后，才能通过SDK被调起。
