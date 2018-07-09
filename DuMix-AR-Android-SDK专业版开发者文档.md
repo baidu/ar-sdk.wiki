@@ -200,7 +200,7 @@ void onReset(boolean result);
 void onRelease(boolean result);
 ```
 
-##onStateChange 状态说明
+onStateChange 状态说明
 | 类型      | 字段（MsgField）|   ID | 说明  |
 | :-------- | :-------- | :--------:| :--: |
 | 通用型  |MSG_ON_QUERY_RESOURCE| 2300 | 开始查询资源|
